@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feminino - Fantasias Fantástica</title>
+
+    <!-- Biblioteca de ícones (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ===== CABEÇALHO ===== -->
+<header class="site-header">
+
+    <!-- Parte principal do cabeçalho -->
+    <div class="main-header">
+        <div class="container header-flex">
+
+            <!-- LOGO DO SITE -->
+            <div class="logo">
+                <!-- Ao clicar, volta para a página inicial -->
+                <a href="index.html">
+                    <img src="img/LOGO.png">
+                </a>
+            </div>
+
+            <!-- MENU SIMPLES -->
+            <nav class="main-nav">
+                <ul>
+
+                    <!-- Link para página inicial -->
+                    <li><a href="index.html">INICIO</a></li>
+
+                    <!-- Página atual (fica destacada) -->
+                    <li><a href="feminino.html" class="active">FEMININO</a></li>
+
+                </ul>
+            </nav>
+
+        </div>
+    </div>
+
+</header>
+
+<!-- ===== SEÇÃO DE VÍDEO ===== -->
+<section class="video-section" style="padding: 50px 0;">
+    <!-- padding: espaço interno em cima e embaixo -->
+
+    <div class="container">
+
+        <!-- Título centralizado -->
+        <center>
+            <h1>Novidades Femininas em Breve!</h1>
+        </center>
+
+        <br>
+
+        <!-- PLAYER DE VÍDEO -->
+        <video width="100%" controls autoplay muted loop>
+            <!-- width="100%" → ocupa toda largura -->
+            <!-- controls → mostra botões (play, pause, etc) -->
+            <!-- autoplay → inicia automaticamente -->
+            <!-- muted → necessário para autoplay funcionar -->
+            <!-- loop → repete o vídeo -->
+
+            <source src="VIDEO DE NOVIDADES EM BREVE.mp4" type="video/mp4">
+            <!-- Caminho do vídeo -->
+
+            <!-- Mensagem caso o navegador não suporte -->
+            Seu navegador não suporta vídeos.
+        </video>
+
+    </div>
+</section>
+
+</body>
+</html>

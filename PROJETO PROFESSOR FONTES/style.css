@@ -1,0 +1,277 @@
+/* ===== RESET BÁSICO ===== */
+/* Remove margens e espaçamentos padrão do navegador */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; /* Faz largura/altura incluírem borda e padding */
+}
+
+/* Estilo geral do site */
+body { 
+    font-family: 'Poppins', sans-serif; /* Fonte moderna */
+    color: #333; /* Cor padrão do texto */
+}
+
+/* Container central (limita largura do site) */
+.container {
+    max-width: 1200px; /* Largura máxima */
+    margin: 0 auto; /* Centraliza na tela */
+    padding: 0 15px; /* Espaçamento lateral */
+}
+
+/* ===== FAIXA DO TOPO ===== */
+/* Barra rosa com aviso de promoções */
+.top-announcement {
+    background-color: #ff007f; /* Rosa vibrante */
+    color: white; /* Texto branco */
+    text-align: center; /* Centraliza texto */
+    padding: 8px 0; /* Espaçamento vertical */
+    font-size: 14px; /* Tamanho pequeno */
+    font-weight: 500; /* Levemente em negrito */
+}
+
+/* ===== CABEÇALHO PRINCIPAL ===== */
+.main-header {
+    background-color: #fff; /* Fundo branco */
+    padding: 20px 0; /* Espaçamento interno */
+    border-bottom: 1px solid #f0f0f0; /* Linha inferior suave */
+}
+
+/* Organização dos elementos do header */
+.header-flex {
+    display: flex; /* Coloca lado a lado */
+    justify-content: space-between; /* Espaço entre eles */
+    align-items: center; /* Alinha verticalmente */
+}
+
+/* Logo */
+.logo img {
+    height: 60px; /* Altura da logo */
+}
+
+/* ===== BARRA DE BUSCA ===== */
+.search-bar {
+    flex: 0 1 500px; /* Define tamanho da busca */
+    position: relative; /* Necessário para posicionar o botão */
+}
+
+/* Campo de texto da busca */
+.search-bar input {
+    width: 100%; /* Ocupa toda largura */
+    padding: 12px 20px; /* Espaçamento interno */
+    border: 2px solid #ff007f; /* Borda rosa */
+    border-radius: 30px; /* Bordas arredondadas */
+    outline: none; /* Remove contorno ao clicar */
+    font-size: 14px;
+}
+
+/* Botão da busca (lupa) */
+.search-bar button {
+    position: absolute; /* Fica dentro do input */
+    right: 15px; /* Encostado à direita */
+    top: 50%; /* Meio vertical */
+    transform: translateY(-50%); /* Centraliza perfeitamente */
+    background: none; /* Sem fundo */
+    border: none; /* Sem borda */
+    color: #ff007f; /* Rosa */
+    font-size: 18px; /* Tamanho do ícone */
+    cursor: pointer; /* Muda o cursor */
+}
+
+/* ===== ÁREA DO USUÁRIO ===== */
+.user-actions {
+    display: flex; /* Itens lado a lado */
+    gap: 25px; /* Espaço entre eles */
+    align-items: center;
+}
+
+/* Cada item (conta ou carrinho) */
+.action-item {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Espaço entre ícone e texto */
+    cursor: pointer; /* Indica clique */
+}
+
+/* Ícones */
+.action-item i {
+    font-size: 28px; /* Tamanho grande */
+    color: #555; /* Cinza */
+}
+
+/* Texto principal */
+.action-item .text span {
+    display: block; /* Fica em linha separada */
+    font-size: 14px;
+    font-weight: 600; /* Negrito */
+}
+
+/* Texto menor */
+.action-item .text small {
+    font-size: 12px;
+    color: #888; /* Cinza claro */
+}
+
+/* ===== CARRINHO ===== */
+.cart-icon {
+    position: relative; /* Base para o número */
+}
+
+/* Número de itens do carrinho */
+.cart-count {
+    position: absolute;
+    top: -5px; /* Ajuste vertical */
+    right: -10px; /* Ajuste horizontal */
+    background: #ff007f; /* Fundo rosa */
+    color: #fff; /* Texto branco */
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 50%; /* Forma redonda */
+}
+
+/* ===== MENU DE NAVEGAÇÃO ===== */
+.main-nav {
+    background-color: #fff;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); /* Sombra leve */
+}
+
+/* Lista do menu */
+.main-nav ul {
+    list-style: none; /* Remove bolinhas */
+    display: flex; /* Itens lado a lado */
+    justify-content: center; /* Centraliza */
+    gap: 30px; /* Espaço entre itens */
+    padding: 15px 0;
+}
+
+/* Links do menu */
+.main-nav a {
+    text-decoration: none; /* Remove sublinhado */
+    color: #444; /* Cor padrão */
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s; /* Animação suave */
+}
+
+/* Efeito ao passar o mouse e item ativo */
+.main-nav a:hover, 
+.main-nav a.active {
+    color: #ff007f; /* Fica rosa */
+}
+
+/* ===== BOTÃO WHATSAPP ===== */
+.whatsapp-link a {
+    color: #25d366; /* Verde oficial do WhatsApp */
+  
+}
+
+
+                     /* ===== BANNER ===== */
+
+/* Área geral do banner */
+.banner {
+    width: 100%; /* Ocupa toda a largura da tela */
+    overflow: hidden; 
+    /* Esconde qualquer parte das imagens que ultrapassar o limite */
+}
+
+/* Container do slider */
+.slider {
+    position: relative; 
+    /* Permite posicionar elementos dentro dele (ex: botões) */
+
+    max-width: 100%; 
+    /* Garante que não ultrapasse a largura da tela */
+}
+
+/* Área que contém TODAS as imagens */
+.slides {
+    display: flex; 
+    /* Coloca todas as imagens lado a lado (horizontalmente) */
+
+    transition: transform 0.5s ease-in-out; 
+    /* Cria a animação suave ao trocar de imagem */
+    /* transform será controlado pelo JavaScript */
+}
+
+/* Imagens do banner */
+.slides img {
+    width: 100%; 
+    /* Cada imagem ocupa 100% da largura da tela */
+
+    height: 400px; 
+    /* Define altura fixa (banner grande) */
+
+    object-fit: cover; 
+    /* Faz a imagem preencher sem distorcer */
+    /* Pode cortar um pouco, mas mantém proporção bonita */
+}
+
+
+                /* --- PRINCIPAIS FANTASIAS --- */
+
+..popular-themes {
+    padding: 40px 0; 
+    /* Espaçamento interno:
+       40px em cima e embaixo
+       0 nas laterais */
+
+    background-color: #fff; 
+    /* Fundo branco */
+}
+
+
+.popular-themes h2 {
+
+    font-size: 24px;  /* Tamanho da fonte (maior destaque) */
+    margin-bottom: 20px;  /* Espaço abaixo do título */
+    font-weight: bold; /* Deixa o texto em negrito */
+    color: #333; /* Cor do texto (cinza escuro) */
+    
+}
+
+/* Container que segura todos os cartões */
+.themes-wrapper {
+    display: flex;         /* Coloca um ao lado do outro */
+    justify-content: space-between; /* Espalha igualmente */
+    gap: 15px;             /* Espaço entre as caixinhas */
+    overflow-x: auto;      /* Permite rolar para o lado no celular */
+    padding: 10px 5px;
+}
+
+/* Estilo de cada quadradinho (Card) */
+.theme-card {
+    flex: 1;               /* Faz todos terem o mesmo tamanho */
+    min-width: 180px;      /* Largura mínima para não esmagar a logo */
+    height: 100px;         /* Altura fixa igual à imagem de referência */
+    border: 1px solid #000; /* Borda preta fina da referência */
+    border-radius: 22px;   /* Cantos arredondados */
+    display: flex;         /* Centraliza a imagem dentro da caixa */
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    cursor: pointer;
+    transition: 0.3s;      /* Suaviza o efeito de passar o mouse */
+}
+
+/* Imagem da Logo dentro da caixa */
+.theme-card img {
+    max-width: 80%;        /* Garante que a logo não bata nas bordas */
+    max-height: 70%;       /* Mantém a proporção */
+    object-fit: contain;   /* Não deixa a imagem distorcer */
+}
+
+/* Efeito ao passar o mouse */
+.theme-card:hover {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Sombra suave */
+    transform: translateY(-3px);            /* Sobe levemente */
+}
+
+                          /* --- PRINCIPAIS FANTASIAS --- */
+.video-player {
+    border-radius: 15px;      /* Bordas arredondadas para combinar com o site */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2); /* Sombra para dar profundidade */
+    display: block;
+    max-width: 1000px;        /* Limita a largura para não ficar gigante */
+    margin: 0 auto;           /* Centraliza na página */
+}

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantasias Fantástica</title>
+    
+    <!-- Biblioteca de ícones (lupa, carrinho, usuário, etc) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Arquivo de estilo (CSS) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ===== CABEÇALHO DO SITE ===== -->
+<header class="site-header">
+
+    <!-- Barra rosa no topo com promoções -->
+    <div class="top-announcement">
+        <div class="container">
+            <p>🚚 Frete Grátis nas compras acima de R$ 299 | 💳 10x sem juros</p>
+        </div>
+    </div>
+
+    <!-- Parte principal do cabeçalho -->
+    <div class="main-header">
+        <div class="container header-flex">
+
+            <!-- LOGO (clicando volta para a página inicial) -->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/LOGO.png" alt="Fantasias Fantástica">
+                </a>
+            </div>
+
+            <!-- BARRA DE PESQUISA -->
+            <div class="search-bar">
+                <form>
+                    <!-- Campo onde o usuário digita -->
+                    <input type="text" name="q" placeholder="O que você está procurando hoje?">
+
+                    <!-- Botão com ícone de lupa -->
+                    <button type="submit">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- ÁREA DO USUÁRIO -->
+            <div class="user-actions">
+
+                <!-- Conta do usuário -->
+                <div class="action-item">
+                    <i class="fa-regular fa-circle-user"></i>
+                    <div class="text">
+                        <span>Minha Conta</span>
+                        <small>Entrar / Cadastrar</small>
+                    </div>
+                </div>
+
+                <!-- Carrinho de compras -->
+                <div class="action-item cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <!-- Número de itens no carrinho -->
+                    <span class="cart-count">0</span>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- MENU DE NAVEGAÇÃO -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul>
+
+                <!-- Página atual -->
+                <li><a href="index.html" class="active">INICIO</a></li>
+
+                <!-- Links para outras páginas -->
+                <li><a href="feminino.html">FEMININO</a></li>
+                <li><a href="masculino.html">MASCULINO</a></li>
+                <li><a href="infantil.html">INFANTIL</a></li>
+
+                <!-- Botão especial do WhatsApp -->
+                <li class="whatsapp-link">
+                    <a href="#">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        COMPRE PELO WHATSAPP
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+
+</header>
+
+<!-- ===== BANNER (IMAGENS GRANDES) ===== -->
+<section class="banner">
+    <div class="slider">
+
+        <!-- Container que guarda todas as imagens -->
+        <div class="slides">
+            <img src="img/BANER 01.jpg" alt="Banner 1">
+            <img src="img/BANER 02.jpg" alt="Banner 2">
+            <img src="img/BANER 03.jpg" alt="Banner 3">
+        </div>
+
+    </div>
+</section>
+
+<!-- Espaçamento -->
+<br><br>
+
+<!-- Título da seção -->
+<center><h1>Principais Fantasias</h1></center>
+
+<br><br>
+
+<!-- ===== TEMAS MAIS PROCURADOS ===== -->
+<section class="popular-themes">
+    <div class="container">
+
+        <!-- Área que organiza os cards -->
+        <div class="themes-wrapper">
+
+            <!-- Cada "card" é uma imagem -->
+            <div class="theme-card">
+                <img src="img/homem.png" alt="Tema Homem">
+            </div>
+
+            <div class="theme-card">
+                <img src="img/logo-toystory.png" alt="Toy Story">
+            </div>
+
+            <div class="theme-card">
+                <img src="img/logo-harrypotter.png" alt="Harry Potter">
+            </div>
+
+            <div class="theme-card">
+                <img src="img/logo-avengers.png" alt="Avengers">
+            </div>
+
+            <div class="theme-card">
+                <img src="img/logo-batman.png" alt="Batman">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
